@@ -1,0 +1,19 @@
+{
+  "name": "rabbitmq-bun-app",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start:api": "bun run src/api/server.ts",
+    "start:worker": "bun run src/worker/worker.ts"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@types/amqplib": "^0.10.8",
+    "amqplib": "^0.10.9"
+  }
+}
